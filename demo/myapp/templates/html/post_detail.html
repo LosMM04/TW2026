@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ post.title }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}?v=4">
+    <link rel="stylesheet" href="{% static 'CSS/post_detail_style.css' %}">
+</head>
+<body>
+    <main class="post-detail-container">
+        <h1>{{ post.title }}</h1>
+        <p class="post-date">Posted on {{ post.post_date }}</p>
+        {% if post.image %}
+        <img src="{{ post.image.url }}" alt="{{ post.title }}" class="post-image">
+        {% endif %}
+        <p class="post-paragraph">{{ post.paragraph }}</p>
+        <p class="post-more-details">{{ post.more_details_for_the_dedicated_page }}</p>
+    </main>
+</body>
+</html>
