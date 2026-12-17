@@ -96,6 +96,57 @@ header nav a:hover {
     color: #ffffff;
 }
 
+.reviews-section {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 20px 0 40px;
+}
+
+.reviews-section h2 {
+    margin-bottom: 20px;
+    color: #222b36;
+}
+
+.reviews-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.review-item {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e2e6ea;
+}
+
+.review-item p {
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.review-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-delete {
+    background-color: #c0392b;
+    color: #ffffff;
+}
+
+.btn-delete:hover {
+    background-color: #a93226;
+    color: #ffffff;
+}
+
 footer {
     background-color: #222b36;
     color: white;
